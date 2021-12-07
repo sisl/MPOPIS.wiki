@@ -20,6 +20,9 @@ function RLBase.reward(env::MountainCarEnv{A,T}) where {A,T}
 end
 ```
 ### Car Racing Environment
+The car racing environment has the option to be run on multiple tracks. The default track and the one used in the simulations is a 1.18 km track with a lane width of 15 m. The track is shown below. All scenarios started with car 1 at the origin with other cars offset left and right by 5 m. Each car was oriented toward the positive y-axis and had a longitudinal velocity of 10 m/s at t=0. The parameters used for the car model and the dynamics can be seen in the code [here](https://github.com/sisl/MPOPIS/blob/b7d09ab8bd33b7afc96cea15d69dcd72e29794b1/src/envs/car_racing.jl#L70). The model parameters and dynamics were implemented from [Brown and Gerdes (2020)](https://ieeexplore.ieee.org/document/8910387) and [Subosits and Gerdes (2021)](https://ieeexplore.ieee.org/document/9325924).
+
+<img src="https://github.com/sisl/MPOPIS/blob/main/gifs/track.png" width="500" height="500" />
 
 
 ## Algorithm Details
@@ -106,4 +109,3 @@ For a given effective sample size, the CE and CMA methods benefited from using f
 
 ### MPOPI CMA - 150 Samples, 10 Iterations
 <img src="https://github.com/sisl/MPOPIS/blob/main/gifs/mcr-4-cmamppi-150-50-10.0-1.0-0.0625-1-1.gif" width="750" height="750" />
-
