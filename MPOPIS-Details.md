@@ -95,6 +95,20 @@ The car racing environment has the option to be run on multiple tracks. The defa
 | CMA Step FActor (σ)    | --- | --- |  --- | ---  | ---  | 0.5 |
 | CMA Elite Threshold    | --- | --- |  --- | ---  | ---  | 0.8 |
 
+### HalfCheetah-v4 and Ant-v3
+
+| Parameters             | `:mppi` | `:cemppi` |
+| ----------             | :-----: | :--------: |
+| Samples                | 250, 500, 1000, 1500, 3000 | 50, 100, 125, 150, 200 | 
+| Horizon                | 50 | 50 | 
+| Inverse Temp (λ)       | 1.0 | 1.0 |
+| Control Cost Param (α) | 1.0 | 1.0 | 
+| Init Control Sequence  | 0.0, ..., 0.0 | 0.0, ..., 0.0 | 
+| Control Covariance     | I(6) * 0.25 | I(6) * 0.25 | 
+| AIS Iterations         | --- | 5, 5, 8, 10, 15 | 
+| CE Elite Threshold     | --- | 0.8 |  
+| CE Σ Estimation Method | --- | `:ss` |   
+
 ## Covariance Estimation
 For `:PMCMPPI`, `:μaismppi`, and `:μΣaismppi`, the covariance was estimated with the maximum likelihood estimator (`:mle`). The CE method used the `:mle` method and `:ss` method which is a the Schaffer & Strimmer shrinkage estimator. Different covariance estimation techniques were implemented through the integration of [CovarianceEstimation.jl](https://github.com/mateuszbaran/CovarianceEstimation.jl). The methods tested were
  - `:mle` = maximum liklihood estimation
