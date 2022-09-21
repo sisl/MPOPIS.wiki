@@ -97,7 +97,7 @@ The car racing environment has the option to be run on multiple tracks. The defa
 
 ### HalfCheetah-v4 and Ant-v4
 
-The numbers presented in the paper used `terminate_when_unhealthy=True` for Ant-v4.
+The numbers presented in the paper used `terminate_when_unhealthy=False` for Ant-v4.
 
 | Parameters             | `:mppi` | `:cemppi` |
 | ----------             | :-----: | :--------: |
