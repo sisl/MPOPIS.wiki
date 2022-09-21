@@ -95,7 +95,9 @@ The car racing environment has the option to be run on multiple tracks. The defa
 | CMA Step FActor (σ)    | --- | --- |  --- | ---  | ---  | 0.5 |
 | CMA Elite Threshold    | --- | --- |  --- | ---  | ---  | 0.8 |
 
-### HalfCheetah-v4 and Ant-v3
+### HalfCheetah-v4 and Ant-v4
+
+The numbers presented in the paper used `terminate_when_unhealthy=True` for Ant-v4.
 
 | Parameters             | `:mppi` | `:cemppi` |
 | ----------             | :-----: | :--------: |
